@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Roei Mesilaty
 
-🌟 **Aspiring Software Developer** | 💻 **Third-Year Computer Science Student**
+🌟 **Software Developer @ CyberArk** | 💻 **Master's Computer Science Student**
 
-Welcome to my GitHub! I'm Roei Mesilaty, a highly motivated third-year Computer Science student at Bar-Ilan University, with a GPA of 86+. I thrive on tackling challenging problems with creativity and dedication.
+Welcome to my GitHub! I'm Roei Mesilaty, a highly motivated Master's Computer Science student at Bar-Ilan University. I thrive on tackling challenging problems with creativity and dedication.
 
 ---
 
 ## 🌐 About Me
 
-- 🎓 **Education**: Pursuing a Bachelor's degree in Computer Science, focusing on Algorithms, Programming, Machine Learning and Mathematical Foundations.
+- 🎓 **Education**: Bachelor's degree in Computer Science, focusing on Algorithms, Programming, Machine Learning and Mathematical Foundations.
 - 🛡 **Certifications**: Completed Google Cybersecurity Certificate, gaining expertise in `Python`, `Linux`, `SQL`, and `SIEM tools`.
 
 ---
