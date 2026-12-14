@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Roei Mesilaty
 
-🌟 **Software Developer @ CyberArk** | 💻 **Master's Computer Science Student**
+🌟 **Software Developer @ Palo Alto Networks** | 💻 **Master's Computer Science Student**
 
 Welcome to my GitHub! I'm Roei Mesilaty, a highly motivated Master's Computer Science student at Bar-Ilan University. I thrive on tackling challenging problems with creativity and dedication.
 
